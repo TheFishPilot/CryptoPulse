@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Pulse - Real-time Cryptocurrency Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 Crypto Pulse</h1>
+            <p class="subtitle">Real-time cryptocurrency tracking dashboard</p>
+        </header>
+
+        <main>
+            <div class="crypto-grid" id="cryptoGrid">
+                <!-- Crypto cards will be dynamically inserted here -->
+            </div>
+
+            <div class="loading" id="loading">
+                <div class="pulse"></div>
+                <p>Loading cryptocurrency data...</p>
+            </div>
+
+            <div class="error" id="error" style="display: none;">
+                <p>Failed to load cryptocurrency data. Please check your connection.</p>
+                <button onclick="retryConnection()">Retry</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>Live prices powered by CoinCap API</p>
+            <p class="connection-status" id="connectionStatus">🔴 Disconnected</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
